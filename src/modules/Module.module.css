@@ -1,0 +1,220 @@
+.module {
+  min-height: 100vh;
+}
+
+.header {
+  padding: clamp(3rem, 8vw, 6rem) clamp(1.5rem, 4vw, 3rem) 2rem;
+  max-width: 900px;
+}
+
+.eyebrow {
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  margin-bottom: 1rem;
+}
+
+.header h1 {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  margin-bottom: 1rem;
+}
+
+.lede {
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+  max-width: 52ch;
+}
+
+.content {
+  padding: 0 clamp(1.5rem, 4vw, 3rem) 4rem;
+  max-width: 1100px;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.block h2 {
+  font-size: 1.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.copy {
+  color: var(--color-text-muted);
+  max-width: 65ch;
+  line-height: 1.7;
+}
+
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.list li {
+  padding-left: 1.25rem;
+  position: relative;
+}
+
+.list li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--color-gold);
+}
+
+.steps {
+  list-style: none;
+  counter-reset: step;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.steps li {
+  counter-increment: step;
+  padding-left: 3rem;
+  position: relative;
+  color: var(--color-text-muted);
+}
+
+.steps li::before {
+  content: counter(step, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  color: var(--color-gold);
+}
+
+.steps strong {
+  display: block;
+  color: var(--color-text);
+  margin-bottom: 0.25rem;
+}
+
+.tiers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1px;
+  background: var(--color-border);
+}
+
+.tierCard {
+  padding: 2rem;
+  background: var(--color-bg-elevated);
+}
+
+.tierCard h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.tierSub {
+  font-size: 0.8rem;
+  color: var(--color-gold);
+  margin-bottom: 1.25rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.tierCard ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.tierCard li {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  padding-left: 1rem;
+  position: relative;
+}
+
+.tierCard li::before {
+  content: '·';
+  position: absolute;
+  left: 0;
+  color: var(--color-gold);
+}
+
+.paths {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.pathCard {
+  padding: 2.5rem;
+  border: 1px solid var(--color-border);
+  background: var(--color-bg-elevated);
+  scroll-margin-top: 2rem;
+}
+
+.pathCard h2 {
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.specList {
+  list-style: none;
+  margin: 1.25rem 0 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+}
+
+.specList li {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.specList li::before {
+  content: '✓ ';
+  color: var(--color-gold);
+}
+
+.venueGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.venueCard {
+  padding: 1.75rem;
+  border: 1px solid var(--color-border);
+  background: var(--color-bg-card);
+}
+
+.venueCard h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.35rem;
+}
+
+.venueType {
+  font-size: 0.8rem;
+  color: var(--color-gold);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.venueCard dl {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.venueCard dt {
+  font-size: 0.65rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.venueCard dd {
+  font-size: 0.9rem;
+  color: var(--color-text);
+}

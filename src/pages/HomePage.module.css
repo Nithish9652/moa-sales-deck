@@ -1,0 +1,236 @@
+.page {
+  display: flex;
+  flex-direction: column;
+}
+
+.intro {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-end;
+}
+
+.introContent {
+  position: relative;
+  z-index: 2;
+  padding: clamp(2rem, 6vw, 5rem);
+  max-width: 960px;
+  animation: fadeUp 1s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.prehead {
+  font-size: 0.7rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  margin-bottom: 1.25rem;
+}
+
+.introContent h1 {
+  font-size: clamp(2.75rem, 7vw, 5rem);
+  line-height: 1.05;
+  margin-bottom: 1.25rem;
+}
+
+.headlineAccent {
+  display: block;
+  font-style: italic;
+  color: var(--color-text-muted);
+  font-size: 0.65em;
+  margin-top: 0.35em;
+}
+
+.lede {
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+  max-width: 56ch;
+  margin-bottom: 2rem;
+}
+
+.introActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.primaryCta {
+  display: inline-flex;
+  padding: 1rem 2rem;
+  background: var(--color-gold);
+  color: #0a0a09;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: background var(--transition);
+}
+
+.primaryCta:hover {
+  background: var(--color-accent);
+}
+
+.secondaryCta {
+  display: inline-flex;
+  align-items: center;
+  padding: 1rem 2rem;
+  border: 1px solid var(--color-border);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  transition: border-color var(--transition), color var(--transition);
+}
+
+.secondaryCta:hover {
+  border-color: var(--color-gold);
+  color: var(--color-gold);
+}
+
+.scrollHint {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  animation: pulseGlow 3s ease-in-out infinite;
+}
+
+.statsSection {
+  padding: 0 clamp(1rem, 4vw, 3rem) 3rem;
+  max-width: 1400px;
+  margin: -4rem auto 0;
+  position: relative;
+  z-index: 3;
+  width: 100%;
+}
+
+.hub,
+.modules {
+  padding: clamp(3rem, 6vw, 5rem) clamp(1.5rem, 4vw, 3rem);
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.hubHeader {
+  margin-bottom: 2.5rem;
+}
+
+.hubHeader h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 0.5rem;
+}
+
+.hubHeader p {
+  color: var(--color-text-muted);
+  max-width: 48ch;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1px;
+  background: var(--color-border);
+}
+
+.card {
+  position: relative;
+  min-height: 280px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background: var(--color-bg-card);
+  overflow: hidden;
+  animation: fadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+  transition: transform var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.cardBg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.35;
+  transition: opacity var(--transition), transform 0.8s ease;
+}
+
+.card:hover .cardBg {
+  opacity: 0.55;
+  transform: scale(1.05);
+}
+
+.card > *:not(.cardBg) {
+  position: relative;
+  z-index: 1;
+}
+
+.cardIndex {
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  color: var(--color-gold);
+  margin-bottom: auto;
+}
+
+.card h3 {
+  font-size: 1.75rem;
+  margin-bottom: 0.35rem;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  font-style: italic;
+  font-family: var(--font-serif);
+}
+
+.cardCta {
+  margin-top: 1rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+
+.modules {
+  border-top: 1px solid var(--color-border);
+}
+
+.moduleGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.moduleCard {
+  padding: 2rem;
+  border: 1px solid var(--color-border);
+  background: var(--color-bg-elevated);
+  transition: border-color var(--transition), background var(--transition);
+}
+
+.moduleCard:hover {
+  border-color: var(--color-gold-dim);
+  background: var(--color-bg-card);
+}
+
+.moduleCard h3 {
+  font-size: 1.35rem;
+  margin-bottom: 0.5rem;
+}
+
+.moduleCard p {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  margin-bottom: 1rem;
+}
+
+.moduleTag {
+  font-size: 0.65rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}

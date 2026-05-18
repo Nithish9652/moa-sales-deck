@@ -1,0 +1,42 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.75rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: gap var(--transition), background var(--transition), border-color var(--transition);
+}
+
+.btn:hover {
+  gap: 1.1rem;
+}
+
+.primary {
+  background: var(--color-gold);
+  color: #0a0a09;
+}
+
+.primary:hover {
+  background: var(--color-accent);
+}
+
+.ghost {
+  border: 1px solid var(--color-border);
+  background: transparent;
+}
+
+.ghost:hover {
+  border-color: var(--color-gold);
+  color: var(--color-gold);
+}
+
+.arrow {
+  transition: transform var(--transition);
+}
+
+.btn:hover .arrow {
+  transform: translateX(2px);
+}
