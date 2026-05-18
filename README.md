@@ -99,10 +99,7 @@ npm run build
 # deploy dist/ to gh-pages branch
 ```
 
-## Contact CTAs (demo)
+### Vercel: 
 
-Mailto links use illustrative addresses (`leasing@mallofamerica.com`, etc.). Replace with your commercial team's real inboxes before production.
+link: https://moa-sales-deck-flame.vercel.app/
 
----
-
-Built as an interview project demonstrating product thinking, luxury UX, modular architecture, and AI-accelerated delivery.
